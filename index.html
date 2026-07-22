@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Order fried chicken, burgers, wings and wraps from Flex Chicken in Rainham."
+    >
+
+    <title>Flex Chicken | Order Online</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header class="site-header">
+
+        <button
+            class="menu-button"
+            id="menuButton"
+            aria-label="Open navigation menu"
+        >
+            ☰
+        </button>
+
+        <a href="#home" class="logo-link">
+
+            <img
+                src="images/logo.jpg"
+                alt="Flex Chicken logo"
+                class="main-logo"
+            >
+
+        </a>
+
+        <button class="location-button">
+
+            <span class="location-pin">
+                📍
+            </span>
+
+            <span>
+                Rainham RM13
+            </span>
+
+            <span>
+               ⌄
+            </span>
+
+        </button>
+
+        <nav class="account-navigation">
+
+            <a href="#" class="account-link">
+                👤 Log in
+            </a>
+
+            <a href="#" class="account-link">
+                ♙ Sign up
+            </a>
+
+            <button
+                class="basket-button"
+                id="basketButton"
+                aria-label="Open shopping basket"
+            >
+                🛍️
+
+                <span
+                    class="basket-count"
+                    id="basketCount"
+                >
+                    0
+                </span>
+            </button>
+
+        </nav>
+
+    </header>
+
+
+    <!-- =========================
+         MOBILE SIDE MENU
+    ========================== -->
+
+    <aside
+        class="side-menu"
+        id="sideMenu"
+    >
+
+        <button
+            class="close-menu"
+            id="closeMenu"
+            aria-label="Close navigation menu"
+        >
+            ✕
+        </button>
+
+        <a href="#home">
+            Home
+        </a>
+
+        <a href="#popular">
+            Popular
+        </a>
+
+        <a href="#offers">
+            Offers
+        </a>
+
+        <a href="#contact">
+            Contact
+        </a>
+
+    </aside>
+
+
+    <main>
+
+        <!-- =========================
+             HERO SECTION
+        ========================== -->
+
+        <section
+            class="hero-section"
+            id="home"
+        >
+
+            <div class="hero-content">
+
+                <h1 class="hero-title">
+
+                    Your favourite
+
+                    <span>
+                        Fried Chicken.
+                    </span>
+
+                    Delivered.
+
+                </h1>
+
+                <p class="hero-description">
+
+                    Order fried chicken, burgers, wings and more
+                    from
+
+                    <strong>
+                        Flex Chicken
+                    </strong>
+
+                    in Rainham.
+
+                </p>
+
+
+                <!-- Address search -->
+
+                <form
+                    class="address-form"
+                    id="addressForm"
+                >
+
+                    <span class="address-icon">
+                        📍
+                    </span>
+
+                    <input
+                        type="text"
+                        id="addressInput"
+                        placeholder="Enter your full address"
+                        aria-label="Delivery address"
+                    >
+
+                    <button
+                        type="submit"
+                        class="find-food-button"
+                    >
+                        Find food
+                    </button>
+
+                </form>
+
+
+                <!-- Delivery information -->
+
+                <div class="delivery-information">
+
+                    <div class="delivery-item">
+
+                        <span class="delivery-icon">
+                            🛵
+                        </span>
+
+                        <div>
+
+                            <strong>
+                                Delivery
+                            </strong>
+
+                            <p>
+                                35–45 min
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="delivery-item">
+
+                        <span class="delivery-icon">
+                            🛍️
+                        </span>
+
+                        <div>
+
+                            <strong>
+                                Collection
+                            </strong>
+
+                            <p>
+                                20 min
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="delivery-item">
+
+                        <span class="delivery-icon">
+                            ✅
+                        </span>
+
+                        <div>
+
+                            <strong>
+                                100% Halal
+                            </strong>
+
+                            <p>
+                                Always
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Hero food image -->
+
+            <div class="hero-image-area">
+
+                <img
+                    src="images/hero-food.jpg"
+                    alt="Flex Chicken fried chicken, burger and chips"
+                    class="hero-food-image"
+                >
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             OFFER BANNER
+        ========================== -->
+
+        <section
+            class="offer-banner"
+            id="offers"
+        >
+
+            <div class="offer-details">
+
+                <span class="offer-icon">
+                    🏷️
+                </span>
+
+                <div>
+
+                    <h2>
+                        Limited items on offer
+                    </h2>
+
+                    <p>
+                        Order online and enjoy selected deals.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <a
+                href="#popular"
+                class="order-now-button"
+            >
+                ORDER NOW
+                <span>→</span>
+            </a>
+
+        </section>
+
+
+        <!-- =========================
+             POPULAR PRODUCTS
+        ========================== -->
+
+        <section
+            class="popular-section"
+            id="popular"
+        >
+
+            <div class="section-heading">
+
+                <h2>
+                    Popular right now
+                </h2>
+
+                <a href="#" class="view-all-link">
+                    View all →
+                </a>
+
+            </div>
+
+
+            <div class="product-grid">
+
+
+                <!-- Product 1 -->
+
+                <article
+                    class="product-card"
+                    data-product="Prime Wings"
+                    data-price="4.99"
+                >
+
+                    <img
+                        src="images/prime-wings.jpg"
+                        alt="Prime Wings"
+                        class="product-image"
+                    >
+
+                    <h3>
+                        Prime Wings (6pcs)
+                    </h3>
+
+                    <div class="product-bottom">
+
+                        <span class="product-price">
+                            £4.99
+                        </span>
+
+                        <button
+                            class="add-button"
+                            aria-label="Add Prime Wings to basket"
+                        >
+                            +
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Product 2 -->
+
+                <article
+                    class="product-card"
+                    data-product="Classic Fillet Burger"
+                    data-price="5.49"
+                >
+
+                    <img
+                        src="images/fillet-burger.jpg"
+                        alt="Classic Fillet Burger"
+                        class="product-image"
+                    >
+
+                    <h3>
+                        Classic Fillet Burger
+                    </h3>
+
+                    <div class="product-bottom">
+
+                        <span class="product-price">
+                            £5.49
+                        </span>
+
+                        <button
+                            class="add-button"
+                            aria-label="Add Classic Fillet Burger to basket"
+                        >
+                            +
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Product 3 -->
+
+                <article
+                    class="product-card"
+                    data-product="9mm Chips"
+                    data-price="2.49"
+                >
+
+                    <img
+                        src="images/chips.jpg"
+                        alt="9mm Chips"
+                        class="product-image"
+                    >
+
+                    <h3>
+                        9mm Chips
+                    </h3>
+
+                    <div class="product-bottom">
+
+                        <span class="product-price">
+                            £2.49
+                        </span>
+
+                        <button
+                            class="add-button"
+                            aria-label="Add 9mm Chips to basket"
+                        >
+                            +
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Product 4 -->
+
+                <article
+                    class="product-card"
+                    data-product="Spicy Chicken Wrap"
+                    data-price="5.49"
+                >
+
+                    <img
+                        src="images/chicken-wrap.jpg"
+                        alt="Spicy Chicken Wrap"
+                        class="product-image"
+                    >
+
+                    <h3>
+                        Spicy Chicken Wrap
+                    </h3>
+
+                    <div class="product-bottom">
+
+                        <span class="product-price">
+                            £5.49
+                        </span>
+
+                        <button
+                            class="add-button"
+                            aria-label="Add Spicy Chicken Wrap to basket"
+                        >
+                            +
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- Product 5 -->
+
+                <article
+                    class="product-card"
+                    data-product="BBQ Ribs"
+                    data-price="6.99"
+                >
+
+                    <img
+                        src="images/bbq-ribs.jpg"
+                        alt="BBQ Ribs"
+                        class="product-image"
+                    >
+
+                    <h3>
+                        BBQ Ribs
+                    </h3>
+
+                    <div class="product-bottom">
+
+                        <span class="product-price">
+                            £6.99
+                        </span>
+
+                        <button
+                            class="add-button"
+                            aria-label="Add BBQ Ribs to basket"
+                        >
+                            +
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             BENEFITS SECTION
+        ========================== -->
+
+        <section class="benefits-section">
+
+            <article class="benefit-card">
+
+                <span class="benefit-icon">
+                    🛵
+                </span>
+
+                <div>
+
+                    <h3>
+                        Fast delivery
+                    </h3>
+
+                    <p>
+                        Straight to your door
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <article class="benefit-card">
+
+                <span class="benefit-icon">
+                    🛡️
+                </span>
+
+                <div>
+
+                    <h3>
+                        Trusted &amp; safe
+                    </h3>
+
+                    <p>
+                        Secure payments
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <article class="benefit-card">
+
+                <span class="benefit-icon">
+                    ✅
+                </span>
+
+                <div>
+
+                    <h3>
+                        100% Halal
+                    </h3>
+
+                    <p>
+                        Quality you can trust
+                    </p>
+
+                </div>
+
+            </article>
+
+
+            <article class="benefit-card">
+
+                <span class="benefit-icon">
+                    😊
+                </span>
+
+                <div>
+
+                    <h3>
+                        Great offers
+                    </h3>
+
+                    <p>
+                        Save more every time
+                    </p>
+
+                </div>
+
+            </article>
+
+        </section>
+
+    </main>
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer
+        class="site-footer"
+        id="contact"
+    >
+
+        <img
+            src="images/logo.jpg"
+            alt="Flex Chicken logo"
+            class="footer-logo"
+        >
+
+        <p>
+            Flex Chicken, Rainham, London RM13
+        </p>
+
+        <p>
+            © 2026 Flex Chicken. Flex Your Flavour.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
