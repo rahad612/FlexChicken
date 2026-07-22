@@ -38,8 +38,8 @@ input {
 /* HEADER */
 
 .site-header {
-    min-height: 84px;
-    padding: 12px 4%;
+    min-height: 100px;
+    padding: 14px 4%;
     display: grid;
     grid-template-columns: auto auto 1fr auto;
     align-items: center;
@@ -61,12 +61,14 @@ input {
 .logo-link {
     display: flex;
     align-items: center;
+    justify-content: center;
 }
 
 .main-logo {
-    width: 210px;
-    height: 58px;
+    width: 280px;
+    height: auto;
     object-fit: contain;
+    transition: 0.3s ease;
 }
 
 .location-button {
@@ -515,7 +517,7 @@ input {
     }
 
     .main-logo {
-        width: 145px;
+        width: 220px;
     }
 
     .location-button {
